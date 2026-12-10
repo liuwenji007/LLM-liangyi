@@ -1,0 +1,13 @@
+date: 2026-11-05
+side: light
+vendor: 待补充
+model: 待补充
+title: Transform a quick drawing into a live app with Gemini.
+summary: 待补充。脚本只抓到来源标题和发布日期，需要人工改写，并决定这是明史还是暗史。
+category: []
+basis: official
+sources:
+  - url: https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini
+    archive: https://web.archive.org/web/20261210084424/https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/
+verified: false
+memes: []
