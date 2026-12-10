@@ -1,0 +1,13 @@
+date: 2026-10-23
+side: light
+vendor: 待补充
+model: 待补充
+title: Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)
+summary: 待补充。脚本没有从来源里读到日期，当前日期是抓取当天，需要人工改正，并决定这是明史还是暗史。
+category: []
+basis: official
+sources:
+  - url: https://openai.com/index/scaling-storage-one-billion-users-part-two
+    archive: https://web.archive.org/web/20261210085500/https://openai.com/index/scaling-storage-one-billion-users-part-two/
+verified: false
+memes: []
