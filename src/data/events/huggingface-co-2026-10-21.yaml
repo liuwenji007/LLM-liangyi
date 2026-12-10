@@ -1,0 +1,13 @@
+date: 2026-10-21
+side: light
+vendor: 待补充
+model: 待补充
+title: How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications
+summary: 待补充。脚本没有从来源里读到日期，当前日期是抓取当天，需要人工改正，并决定这是明史还是暗史。
+category: []
+basis: official
+sources:
+  - url: https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization
+    archive: https://web.archive.org/web/20261210085351/https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization
+verified: false
+memes: []
