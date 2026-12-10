@@ -1,0 +1,13 @@
+date: 2026-10-19
+side: light
+vendor: 待补充
+model: 待补充
+title: Securing the agentic insider
+summary: 待补充。脚本只抓到来源标题和发布日期，需要人工改写，并决定这是明史还是暗史。
+category: []
+basis: official
+sources:
+  - url: https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider
+    archive: https://web.archive.org/web/20261210085724/https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider/
+verified: false
+memes: []
